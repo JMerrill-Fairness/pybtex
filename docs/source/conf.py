@@ -64,7 +64,7 @@ master_doc = "index"
 
 # General information about the project.
 project = "Pybtex User’s Guide"  # noqa: RUF001
-copyright = "2025, Andrey Golovizin"
+copyright = "2026, Andrey Golovizin"
 
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
