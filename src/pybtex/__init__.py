@@ -21,9 +21,10 @@
 
 """bibliography processor"""
 
+import importlib.metadata
 from pathlib import Path
 
-__version__ = "0.25.1"
+__version__ = importlib.metadata.version("pybtex")
 
 
 class Engine:
