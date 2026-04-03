@@ -6,7 +6,7 @@ Version 0.26.0
 
 - Converted ``pybtex_doctools`` from setuptools to hatchling.
 
-- Added `pybtex_doctools`` to dev dependencies.
+- Added ``pybtex_doctools`` to dev dependencies.
 
 - Added support for Python 3.13 in CI.
 
