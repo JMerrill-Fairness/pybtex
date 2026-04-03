@@ -1,4 +1,6 @@
-(unreleased)
+Version 0.26.1
+--------------
+(released on April 3, 2026)
 
 - Restored ``latexcodec`` import that was accidentally removed by ruff.
   Thanks, Antoine Lambert!
