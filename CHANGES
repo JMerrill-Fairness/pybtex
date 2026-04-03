@@ -1,6 +1,6 @@
 Version 0.26.0
 --------------
-(unreleased)
+(released on April 2, 2026)
 
 - Converted the project from setuptools to uv for dependency management.
 
@@ -14,7 +14,7 @@ Version 0.26.0
 
 - Changed BitBucket links to Codeberg.
 
-Thanks Renaud Boyer for his contributions!
+Thanks to Renaud Boyer for his contributions!
 
 
 Version 0.25.1
