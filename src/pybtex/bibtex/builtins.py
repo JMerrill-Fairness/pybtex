@@ -123,7 +123,9 @@ def operator_minus(interpreter):
 @builtin("add.period$")
 def add_period(interpreter):
     string = interpreter.pop()
-    if string and string.rstrip("}")[-1] not in ".?!":
+    # As in BibTeX, a string of nothing but right braces gets a period too.
+    stripped = string.rstrip("}")
+    if string and (not stripped or stripped[-1] not in ".?!"):
         string += "."
     interpreter.push(string)
 

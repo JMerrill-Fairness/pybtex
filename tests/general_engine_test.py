@@ -137,6 +137,7 @@ def check_make_bibliography(engine, filenames):
         ["cyrillic.bib", "alpha.bst"],
         ["xampl_mixed.bib", "unsrt_mixed.bst", "xampl_mixed_unsrt_mixed.aux"],
         ["IEEEtran.bib", "IEEEtran.bst", "IEEEtran.aux"],
+        ["xampl.bib", "add_period.bst"],
     ],
 )
 @pytest.mark.parametrize("check", [check_make_bibliography, check_format_from_string])
